@@ -52,7 +52,7 @@ function HomeContent() {
                     <a>Proyectos</a>
                   </li>
                   <li>
-                    <a>Contacto</a>
+                    <a className="btn" onClick={()=>setContacto(true)}>Contacto</a>
                   </li>
                 </ul>
               </nav>
@@ -63,6 +63,7 @@ function HomeContent() {
       <SobreMi isOpen={sobreMi} closeModal={() => setSobreMi(false)} />
       <Educacion isOpen={eduacacion} closeModal={() => setEduacacion(false)} />
       <Trabajo isOpen={trabajo} closeModal={() => setTrabajo(false)} />
+      <Contacto isOpen={contacto} closeModal={()=>setContacto(false)} />
     </div>
   );
 }
